@@ -5,15 +5,15 @@ experimental = true
 actionlint = "1.7.12"
 gh = "2.108.0"
 go = "1.27.5"
-hadolint = "2.17.0"
+hadolint = "2.20.0"
 jq = "1.8.2"
 lefthook = "2.3.3"
 node = "26.15.1"
 oxfmt = "0.75.0"
-regctl = "0.12.0"
+regctl = "0.12.1"
 shellcheck = "0.12.0"
 yq = "4.55.1"
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 
 [tasks.local-build]
 description = "Build and test an app locally"

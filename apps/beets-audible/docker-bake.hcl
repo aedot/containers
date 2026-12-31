@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=pypi depName=beets-audible versioning=pep440
-  default = "1.7.1"
+  default = "1.8.0"
 }
 
 variable "SOURCE" {
